@@ -1,0 +1,12 @@
+4d01f4c47cbb0ae9e9ff7d7fafac2065 *DESCRIPTION
+4d455f55d3aead24584e3bcbe3acfbef *NAMESPACE
+1246a81ee23c4535b7602cf995dc87ad *R/auto_bsts.R
+d93f3e1d569f3cf5ebe7af19a1e3d906 *R/auto_narfima.R
+10b2ff925214479a9464f6b0e9201c77 *R/auto_narima.R
+eb038f82e9146df383bcb2d4b1b4a3c9 *R/auto_nnaive.R
+6449b43064448f13b40cbe461bd83a8a *R/forecast_narfima_class.R
+1846088e2a1d73ad09f4a896e968cc36 *man/auto_narfima.Rd
+66c80a9ada9220c8987f7d1cdad1f121 *man/auto_narima.Rd
+ed3e4126eb56ef0a1acaa38c5ae09390 *man/auto_nbsts.Rd
+6c7e44760244b2e7f6b8d9daa7e4805c *man/auto_nnaive.Rd
+94934571cf791b3c69cbae8263c91a0a *man/forecast_narfima_class.Rd
